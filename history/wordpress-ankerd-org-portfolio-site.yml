@@ -1,7 +1,7 @@
 url: https://wordpress.ankerd.org
-status: up
-code: 200
-responseTime: 2129
-lastUpdated: 2026-12-05T03:58:08.181Z
+status: down
+code: 502
+responseTime: 697
+lastUpdated: 2026-12-06T03:37:28.407Z
 startTime: 2026-09-18T19:32:22.494Z
 generator: Upptime <https://github.com/upptime/upptime>
