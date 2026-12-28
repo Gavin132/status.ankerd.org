@@ -1,7 +1,7 @@
 url: https://nextcloud.ankerd.org
-status: down
-code: 502
-responseTime: 524
-lastUpdated: 2026-12-28T02:32:02.030Z
+status: up
+code: 200
+responseTime: 2031
+lastUpdated: 2026-12-28T02:52:45.787Z
 startTime: 2026-09-18T18:18:16.238Z
 generator: Upptime <https://github.com/upptime/upptime>
