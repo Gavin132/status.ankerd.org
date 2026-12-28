@@ -1,7 +1,7 @@
 url: https://con.ankerd.org
-status: up
-code: 200
-responseTime: 886
-lastUpdated: 2026-12-27T02:06:43.241Z
+status: down
+code: 502
+responseTime: 501
+lastUpdated: 2026-12-28T02:31:33.287Z
 startTime: 2026-09-18T18:18:13.427Z
 generator: Upptime <https://github.com/upptime/upptime>
